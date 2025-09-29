@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="img/favicon.png">
+    <link rel="shortcut icon" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/favicon.png">
+    <link rel="stylesheet" href="./css/global.css">
+    <title>AGGMOTORS - Login</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <a href="index.php">
+                    <img src="img/logo_escura.png" alt="AGGMOTORS" class="logo">
+                </a>
+            </div>
+            <div class="navbar-links">
+                <a href="index.php" class="nav-link">Comprar</a>
+                <a href="pagina-anuncio.php" class="nav-link">Vender</a>
+            </div>
+
+            <div class="entrar-container">
+                <span class="buttonEntrar" id="btnEntrar">Entrar</span>
+                <div class="modalEntrar">
+                    <a href="login.html" class="modal-option active">Login</a>
+                    <a href="cadastro.html" class="modal-option">Cadastrar</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="form-container">
+            <form action="#" method="post" class="form-box" id="form-login">
+                <h2>Login</h2>
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required maxlength="100"
+                           title="Digite um e-mail válido">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" required minlength="8"
+                           title="Digite sua senha">
+                    <span class="error-message" id="senha-error"></span>
+                </div>
+                <button type="submit" class="form-button">Entrar</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 AGGMOTORS. Todos os direitos reservados.</p>
+        <p>Desenvolvido por AGG Group</p>
+    </footer>
+
+<script src="js/validation-utils.js"></script>
+<script src="js/app-core.js"></script>
+</body>
+
+</html>
